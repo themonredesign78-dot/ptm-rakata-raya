@@ -2,76 +2,72 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PTM Rakata Raya</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PTM Rakata Raya Elite V3</title>
 <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-<header>
-  <nav class="container">
-    <div class="brand">
-      <img src="logo-ptm-rakata-raya.png" alt="Logo PTM">
-      <span>PTM RAKATA RAYA</span>
-    </div>
-    <button id="menuBtn">☰</button>
-    <ul id="menu">
-      <li><a href="#home">Beranda</a></li>
-      <li><a href="#about">Tentang</a></li>
-      <li><a href="#schedule">Jadwal</a></li>
-      <li><a href="#ranking">Peringkat</a></li>
-      <li><a href="#gallery">Galeri</a></li>
-      <li><a href="#contact">Kontak</a></li>
-    </ul>
-  </nav>
+<header id="header">
+<div class="container nav">
+<div class="logo"><img src="logo.png"><span>PTM RAKATA RAYA</span></div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+<nav id="menu">
+<a href="#about">Tentang</a>
+<a href="#program">Program</a>
+<a href="#stats">Prestasi</a>
+<a href="#gallery">Galeri</a>
+<a href="#contact">Kontak</a>
+</nav>
+</div>
 </header>
 
-<section id="home" class="hero">
-  <div class="container">
-    <img class="hero-logo" src="logo-ptm-rakata-raya.png" alt="Logo">
-    <h1>PTM RAKATA RAYA</h1>
-    <p>Komunitas dan Pembinaan Tenis Meja Modern Kota Cilegon</p>
-    <a href="#schedule" class="btn">Lihat Jadwal</a>
-  </div>
+<section class="hero">
+<div class="hero-content">
+<img src="logo.png" class="hero-logo">
+<h1>PTM RAKATA RAYA</h1>
+<p>Klub Tenis Meja Modern • Kompetitif • Berprestasi</p>
+<a href="#about" class="btn">Mulai Jelajahi</a>
+</div>
 </section>
 
-<section id="about" class="container">
-  <h2>Tentang Kami</h2>
-  <p>PTM Rakata Raya merupakan wadah pembinaan, kompetisi, dan pengembangan prestasi tenis meja dengan semangat sportivitas, persaudaraan, dan profesionalisme.</p>
+<section id="stats" class="container stats">
+<div class="stat"><h2>150+</h2><p>Anggota</p></div>
+<div class="stat"><h2>25+</h2><p>Turnamen</p></div>
+<div class="stat"><h2>50+</h2><p>Prestasi</p></div>
+<div class="stat"><h2>12</h2><p>Event/Tahun</p></div>
 </section>
 
-<section id="schedule" class="container">
-  <h2>Jadwal Latihan</h2>
-  <table>
-    <tr><th>Hari</th><th>Jam</th><th>Kategori</th></tr>
-    <tr><td>Selasa</td><td>19.00 - 21.00</td><td>Pemula</td></tr>
-    <tr><td>Jumat</td><td>19.00 - 21.00</td><td>Menengah</td></tr>
-    <tr><td>Sabtu</td><td>16.00 - 17.30</td><td>Anak Anak</td></tr>
-    <tr><td>Minggu</td><td>08.00 - 11.00</td><td>Sparing</td></tr>
-  </table>
+<section id="about" class="container section">
+<h2>Tentang PTM Rakata Raya</h2>
+<p>Wadah pembinaan dan pengembangan atlet tenis meja Kota Cilegon dengan semangat sportivitas dan prestasi.</p>
 </section>
 
-<section id="ranking" class="container">
-  <h2>Peringkat Pemain</h2>
-  <div class="cards">
-    <div class="card">🥇 Ranking #1</div>
-    <div class="card">🥈 Ranking #2</div>
-    <div class="card">🥉 Ranking #3</div>
-  </div>
+<section id="program" class="container section grid">
+<div class="card"><h3>Pemula</h3><p>Teknik dasar dan pembinaan.</p></div>
+<div class="card"><h3>Intermediate</h3><p>Strategi dan pengembangan skill.</p></div>
+<div class="card"><h3>Prestasi</h3><p>Persiapan kompetisi resmi.</p></div>
 </section>
 
-<section id="gallery" class="container">
-  <h2>Galeri</h2>
-  <div class="cards">
-    <div class="card">Latihan</div>
-    <div class="card">Turnamen</div>
-    <div class="card">Sparing</div>
-  </div>
+<section id="gallery" class="container section">
+<h2>Galeri Kegiatan</h2>
+<div class="gallery">
+<div class="item">Latihan</div>
+<div class="item">Turnamen</div>
+<div class="item">Sparing</div>
+<div class="item">Gathering</div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Bergabung Bersama PTM Rakata Raya</h2>
+<a href="https://wa.me/6281234567890" class="btn dark">Hubungi Kami</a>
 </section>
 
 <footer id="contact">
-  <p>© 2026 PTM Rakata Raya | Cilegon, Banten</p>
+<img src="logo.png" width="90">
+<p>© 2026 PTM Rakata Raya</p>
 </footer>
-
 <script src="script.js"></script>
 </body>
 </html>
